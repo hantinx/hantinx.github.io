@@ -7,6 +7,26 @@ My full paper list can be found at <a href='https://scholar.google.com/citations
 <div class='paper-box'>
 <div class='paper-box-image'>
 <div>
+<div class="badge" style="font-size: 1.0em;"><b>AAAI 2027</b></div>
+<img src='images/ursi.png' alt="URSI" style="width:100%; height:auto; object-fit:contain;">
+</div>
+</div>
+<div class='paper-box-text' markdown="1">
+
+[Change the View: Scene-Aware Unsupervised Salient Object Detection in Optical Remote Sensing Images](https://openreview.net/forum?id=956qI7NERI)  
+(<b><font color="red">AAAI 2027 Main Conference, CCF-A</font></b>) \\
+**Tianxin Han**, Qing Dong, Bowen Yang
+
+[**Paper**](https://openreview.net/forum?id=956qI7NERI)
+
+- We propose URSI, a scene-aware retrieval framework that exploits dataset-level context to mine foreground and background prototypes and generate reliable pseudo-masks for unsupervised salient object detection in optical remote sensing images.
+
+</div>
+</div>
+
+<div class='paper-box'>
+<div class='paper-box-image'>
+<div>
 <div class="badge" style="font-size: 1.0em;"><b>NeurIPS 2026</b></div>
 <img src='images/mrrcos.png' alt="MRR-COS" style="width:100%; height:auto; object-fit:contain;">
 </div>

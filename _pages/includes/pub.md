@@ -19,7 +19,7 @@ My full paper list can be found at <a href='https://scholar.google.com/citations
 
 [**Paper**](https://openreview.net/forum?id=956qI7NERI)
 
-- We propose URSI, a scene-aware retrieval framework that exploits dataset-level context to mine foreground and background prototypes and generate reliable pseudo-masks for unsupervised salient object detection in optical remote sensing images.
+- We propose URSI, a scene-aware retrieval framework that exploits dataset-level context for unsupervised salient object detection in optical remote sensing images.
 
 </div>
 </div>

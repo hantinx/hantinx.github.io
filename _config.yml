@@ -22,9 +22,9 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 # Site Author
 author:
   name             : "Tianxin Han (韩天鑫)"
-  avatar           : 
-  bio              : <!-- "Dual PhD at UGhent-imec and NEU" -->
-  location         : <!-- "Gent, Belgium" -->
+  avatar           : "/images/logo.png"
+  bio              : <!-- "PhD at UGhent-imec and NEU" -->
+  location         : "Belgium"
   employer         :
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=n2UQdxEAAAAJ"

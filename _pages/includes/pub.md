@@ -8,7 +8,7 @@ My full paper list can be found at <a href='https://scholar.google.com/citations
 <div class='paper-box-image'>
 <div>
 <div class="badge" style="font-size: 1.0em;"><b>ICLR 2027</b></div>
-<img src='images/camoworld.png' alt="CamoWorld" style="width:100%; height:auto; object-fit:contain;">
+<img src='images/CamoWorld.png' alt="CamoWorld" style="width:100%; height:auto; object-fit:contain;">
 </div>
 </div>
 <div class='paper-box-text' markdown="1">

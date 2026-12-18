@@ -7,6 +7,26 @@ My full paper list can be found at <a href='https://scholar.google.com/citations
 <div class='paper-box'>
 <div class='paper-box-image'>
 <div>
+<div class="badge" style="font-size: 1.0em;"><b>ICLR 2027</b></div>
+<img src='images/camoworld.png' alt="CamoWorld" style="width:100%; height:auto; object-fit:contain;">
+</div>
+</div>
+<div class='paper-box-text' markdown="1">
+
+[CamoWorld: Towards Image World Modeling for Camouflaged Object Understanding](https://openreview.net/forum?id=BsS6OGsjc6)  
+(<b><font color="red">ICLR 2027 Main Conference, CCF-A</font></b>) \\
+**Tianxin Han**, Qing Dong, Xingwei Wang, Jie Jia, Gang Wu
+
+[**Paper**](https://openreview.net/forum?id=BsS6OGsjc6)
+
+- We introduce CamoWorld, the first self-supervised latent image world model for camouflaged object understanding, which learns to predict local structures, spatial relations, and appearance variations from raw images.
+
+</div>
+</div>
+
+<div class='paper-box'>
+<div class='paper-box-image'>
+<div>
 <div class="badge" style="font-size: 1.0em;"><b>NeurIPS 2026</b></div>
 <img src='images/mrrcos.png' alt="MRR-COS" style="width:100%; height:auto; object-fit:contain;">
 </div>
